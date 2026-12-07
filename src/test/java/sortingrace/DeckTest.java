@@ -9,7 +9,7 @@ class DeckTest {
     @Test
     void fullSizeMatchesSuitsTimesRanks() {
         int expected = Suit.values().length * Rank.values().length;
-        assertEquals(expected, Deck.FULL_SIZE);
+        assertEquals(Deck.FULL_SIZE, expected);
     }
 
     @Test

@@ -14,7 +14,7 @@ void main() {
     int[][] matrixA = {{1, 2, 7}, {3, 4, 9}, {3, 4, 5}};
     int[][] matrixB = {{2, 1, 8}, {6, 3, 6}, {3, 1, 9}};
     print(matrixA);
-    System.out.println("");
+    IO.println("");
     print(matrixB);
 
 }

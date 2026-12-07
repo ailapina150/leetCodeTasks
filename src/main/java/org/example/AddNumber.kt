@@ -29,18 +29,18 @@ fun arrayToNums(num: IntArray): Int {
 }
 
 fun numToArray(num: Int): IntArray {
-    val result = mutableListOf<Int>();
-    var remander = num;
+    val result = mutableListOf<Int>()
+    var remander = num
     while (remander > 0) {
-        result.add((remander % 10));
+        result.add((remander % 10))
         remander /= 10;
     }
-    return result.toIntArray();
+    return result.toIntArray()
 }
 
 fun addNumbers1(num1: IntArray, num2: IntArray): IntArray {
-    val result = mutableListOf<Int>();
-    var extra = 0;
+    val result = mutableListOf<Int>()
+    var extra = 0
     for (i in 0 until maxOf(num1.size, num2.size)) {
         val first = if (i < num1.size) num1[num1.size - i - 1] else 0
         val second = if (i < num2.size) num2[num2.size - i - 1] else 0
@@ -56,5 +56,5 @@ fun addNumbers1(num1: IntArray, num2: IntArray): IntArray {
     if (extra != 0) {
         result.add(extra)
     }
-    return result.toIntArray();
+    return result.toIntArray()
 }

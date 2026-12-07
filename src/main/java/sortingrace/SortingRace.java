@@ -3,7 +3,7 @@ package sortingrace;
 public class SortingRace {
     private final Card[] cards;
     private int swaps = 0;
-    private int minSwap = 0;
+    private final int minSwap ;
 
     public SortingRace(Card[] initial) {
         this.cards = initial.clone();

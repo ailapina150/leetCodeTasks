@@ -3,7 +3,7 @@ package tictactoe;
 import javax.swing.*;
 
 public class Main {
-    public static void main(String[] args) {
+    static void main() {
 //        test1_Player();
 //        test2_EmptyBoard();
 //        test3_MakeMove();

@@ -1,5 +1,3 @@
-import org.example.RainWater;
-
 import java.util.Random;
 
 public enum TrafficLight {

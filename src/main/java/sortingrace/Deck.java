@@ -5,7 +5,7 @@ import java.util.Random;
 
 public final class Deck {
 
-    public static final int FULL_SIZE = Suit.values().length * Rank.values().length;;
+    public static final int FULL_SIZE = Suit.values().length * Rank.values().length;
     private static final Random RND = new Random();
     private Deck() {
     }

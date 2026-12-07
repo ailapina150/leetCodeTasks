@@ -16,7 +16,7 @@ public class SortingRaceView {
     private final JFrame frame;
     private final JLabel statusLabel;
     private final JPanel boardPanel;
-    private final int handSize;;
+    private final int handSize;
     private SortingRace game;
     private CardView[] cardViews;
 
