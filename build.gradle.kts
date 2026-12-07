@@ -1,6 +1,7 @@
 plugins {
     id("java")
     kotlin("jvm")
+    application
 }
 
 group = "org.example"
@@ -16,12 +17,17 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     testImplementation(kotlin("test"))
 }
+tasks.named<JavaExec>("run") {
+    mainClass.set("org.example.Main")
+    classpath = sourceSets["main"].runtimeClasspath
+    standardInput = System.`in`
+}
 tasks.test {
     useJUnitPlatform()
 }
-//tasks.withType<JavaExec> {
-//    jvmArgs("-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstderr.encoding=UTF-8")
-//}
+tasks.withType<JavaExec> {
+    jvmArgs("-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstderr.encoding=UTF-8")
+}
 kotlin {
     jvmToolchain(25)
 }
